@@ -7,5 +7,8 @@
   "internalChecksFilter": "strict",
   "automerge": true,
   "platformAutomerge": true,
-  "automergeType": "pr"
+  "automergeType": "pr",
+  "vulnerabilityAlerts": {
+    "minimumReleaseAge": "3 days"
+  }
 }
