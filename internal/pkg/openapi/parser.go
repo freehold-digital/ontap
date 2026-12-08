@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/charmbracelet/log"
+	"charm.land/log/v2"
 	"github.com/pb33f/libopenapi"
 	"github.com/pb33f/libopenapi/datamodel"
 	"github.com/pb33f/libopenapi/datamodel/high/base"
@@ -85,9 +85,9 @@ func (p *DefaultSpecParser) parseOpenAPIV3(specPath string) (*v3.Document, error
 		}
 
 		// Build the V3 model
-		model, errs := doc.BuildV3Model()
-		if len(errs) > 0 {
-			return nil, fmt.Errorf("failed to build model: %v", errs)
+		model, err := doc.BuildV3Model()
+		if err != nil {
+			return nil, fmt.Errorf("failed to build model: %w", err)
 		}
 
 		return &model.Model, nil
@@ -117,9 +117,9 @@ func (p *DefaultSpecParser) parseOpenAPIV3(specPath string) (*v3.Document, error
 		}
 
 		// Build the V3 model
-		model, errs := doc.BuildV3Model()
-		if len(errs) > 0 {
-			return nil, fmt.Errorf("failed to build model: %v", errs)
+		model, err := doc.BuildV3Model()
+		if err != nil {
+			return nil, fmt.Errorf("failed to build model: %w", err)
 		}
 
 		return &model.Model, nil

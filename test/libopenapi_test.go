@@ -21,12 +21,9 @@ func TestLibOpenAPI(t *testing.T) {
 	}
 
 	// Build the model
-	model, errs := document.BuildV3Model()
-	if len(errs) > 0 {
-		for _, err := range errs {
-			t.Logf("Error building model: %v", err)
-		}
-		t.Fatalf("Failed to build model: %d errors", len(errs))
+	model, err := document.BuildV3Model()
+	if err != nil {
+		t.Fatalf("Failed to build model: %v", err)
 	}
 
 	// Print the model
