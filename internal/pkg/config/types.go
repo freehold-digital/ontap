@@ -3,6 +3,8 @@ package config
 import (
 	"encoding/json"
 	"time"
+
+	"gopkg.in/yaml.v3"
 )
 
 // Config represents the main configuration structure for OnTap
@@ -46,10 +48,10 @@ func (d Duration) String() string {
 	return d.Duration.String()
 }
 
-// UnmarshalYAML implements the yaml.Unmarshaler interface
-func (d *Duration) UnmarshalYAML(unmarshal func(interface{}) error) error {
+// UnmarshalYAML implements the yaml.v3 Unmarshaler interface.
+func (d *Duration) UnmarshalYAML(value *yaml.Node) error {
 	var s string
-	if err := unmarshal(&s); err != nil {
+	if err := value.Decode(&s); err != nil {
 		return err
 	}
 

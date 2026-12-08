@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/charmbracelet/log"
+	"charm.land/log/v2"
 	"github.com/freehold-digital/ontap/internal/pkg/cache"
 	"github.com/freehold-digital/ontap/internal/pkg/config"
 	"github.com/freehold-digital/ontap/internal/pkg/http"
