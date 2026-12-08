@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/charmbracelet/log"
+	"charm.land/log/v2"
 	v3 "github.com/pb33f/libopenapi/datamodel/high/v3"
 )
 

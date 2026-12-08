@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/charmbracelet/log"
+	"charm.land/log/v2"
 	"github.com/freehold-digital/ontap/internal/pkg/openapi"
 	v3 "github.com/pb33f/libopenapi/datamodel/high/v3"
 )
