@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/charmbracelet/log"
+	"charm.land/log/v2"
 	"github.com/freehold-digital/ontap/internal/pkg/config"
 	"github.com/freehold-digital/ontap/internal/pkg/utils"
 	"github.com/spf13/cobra"
