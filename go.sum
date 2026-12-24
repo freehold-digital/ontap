@@ -94,6 +94,8 @@ github.com/pb33f/libopenapi v0.45.3 h1:TAZzoy/3+akusE1ELZLUbnrIxR2AbDABljUY4eLr6
 github.com/pb33f/libopenapi v0.45.3/go.mod h1:qc4yBbHIBbkKuPdxBCe10I1jUoTJ+/KY8jzyZZljhlk=
 github.com/pb33f/libopenapi v0.45.5 h1:gfmf1tyfVW1EpKpldHlfBFP2f+fgNS163GuHdIKGJfc=
 github.com/pb33f/libopenapi v0.45.5/go.mod h1:qc4yBbHIBbkKuPdxBCe10I1jUoTJ+/KY8jzyZZljhlk=
+github.com/pb33f/libopenapi v0.46.0 h1:oEY3TSfOPMy+TCrDei032zb76uQmkBxqhqWp9Jby3uw=
+github.com/pb33f/libopenapi v0.46.0/go.mod h1:qc4yBbHIBbkKuPdxBCe10I1jUoTJ+/KY8jzyZZljhlk=
 github.com/pb33f/ordered-map/v2 v2.3.0 h1:k2OhVEQkhTCQMhAicQ3Z6iInzoZNQ7L9MVomwKBZ5WQ=
 github.com/pb33f/ordered-map/v2 v2.3.0/go.mod h1:oe5ue+6ZNhy7QN9cPZvPA23Hx0vMHnNVeMg4fGdCANw=
 github.com/pb33f/ordered-map/v2 v2.3.2 h1:wDyaZ2Pv9QLh64X4utCeD5Zoi9nIv2aW3lwv172O5PQ=
